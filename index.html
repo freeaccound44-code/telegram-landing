@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Telegram Channel</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+text-align:center;
+}
+
+.box{
+background:#222;
+padding:30px;
+border-radius:15px;
+max-width:350px;
+width:90%;
+}
+
+button{
+padding:15px 25px;
+font-size:18px;
+background:#0088cc;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:disabled{
+background:gray;
+cursor:not-allowed;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Telegram Channel</h2>
+
+<p>Please wait <span id="time">10</span> seconds...</p>
+
+<button id="join" disabled>Join Telegram</button>
+
+</div>
+
+<script>
+
+let t=10;
+
+let timer=setInterval(function(){
+
+t--;
+
+document.getElementById("time").innerHTML=t;
+
+if(t<=0){
+
+clearInterval(timer);
+
+let btn=document.getElementById("join");
+
+btn.disabled=false;
+
+btn.onclick=function(){
+
+window.location.href="https://t.me/+sZLqEKe7SuVkZWQ1";
+
+}
+
+}
+
+},1000);
+
+</script>
+
+</body>
+</html>
